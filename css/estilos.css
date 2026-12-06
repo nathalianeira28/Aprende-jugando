@@ -482,3 +482,13 @@ main#pantalla { position: relative; z-index: 1; padding: 1.2rem clamp(1rem, 3vw,
   .objetivo-teclado { font-size: 1.8rem; letter-spacing: .15rem; }
   .objetivo-teclado .palabra-teclado span { white-space: pre; }
 }
+
+/* Bienvenida en una sola pantalla, centrada (sin la ilustración grande del búho) */
+.bienvenida { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 0; min-height: calc(100vh - 6rem); min-height: calc(100dvh - 6rem); padding-top: 0; }
+.bienvenida > div { max-width: 40rem; }
+.bienvenida .chips { justify-content: center; margin-top: 2rem; }
+.bienvenida .titulo-app { margin-bottom: 1.6rem; }
+@media (max-width: 600px) {
+  .bienvenida .chips { margin-top: 1.4rem; gap: .5rem; }
+  .bienvenida .pie-bienvenida { margin-top: 1.2rem; }
+}

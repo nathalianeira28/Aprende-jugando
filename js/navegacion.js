@@ -60,7 +60,6 @@ AJ.nav = (function () {
         ]),
         el('p', { class: 'autora' }, ['✨ Creado por ', el('b', {}, 'Leszlie Nathalia Neira')])
       ]),
-      el('div', { class: 'ilustracion-bienvenida', html: AJ.dibujos.bienvenida() })
     ]));
   }
 
